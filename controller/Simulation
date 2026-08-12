@@ -1,0 +1,15 @@
+WRITE: Data = 11
+WRITE: Data = 22
+WRITE: Data = 33
+WRITE: Data = 44
+READ : Data = 11
+READ : Data = 22
+READ : Data = 33
+READ : Data = 44
+----------------------------------------
+FIFO CONTROLLER SIMULATION
+----------------------------------------
+Data Width : 8 bits
+FIFO Depth : 16
+Status     : SIMULATION COMPLETED
+----------------------------------------
